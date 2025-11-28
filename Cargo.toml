@@ -1,0 +1,17 @@
+[package]
+name = "rust-mini-redis"
+version = "0.1.0"
+edition = "2024"
+default-run = "rust-mini-redis"
+
+[dependencies]
+tokio = { version = "1", features = ["full", "tracing"] }
+bytes = "1"
+tracing = "0.1"
+console-subscriber = "0.2.0"
+tracing-subscriber = "0.3"
+dashmap = "5.5.3"
+byteorder = "1"
+
+[build-dependencies]
+rustc_version = "0.4"

@@ -1,0 +1,1 @@
+$env:RUSTFLAGS="--cfg tokio_unstable"; cargo run --release
